@@ -1,0 +1,29 @@
+# dependencias
+node_modules/
+
+# segredos e credenciais
+.env
+.env.*
+!.env.example
+google-oauth-*.json
+
+# bancos locais (conversas reais nunca entram no repositorio)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# arquivos gerados em tempo de execucao
+comprovantes/
+notas-reuniao/
+*.log
+*.err
+tunnel_url.txt
+deploy.lock
+
+# binario do tunel (baixe o seu em https://ngrok.com/download)
+ngrok/
+
+# sistema
+.DS_Store
+Thumbs.db
